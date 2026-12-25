@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Rose Eapen, Realtor</title>
+<meta name="description" content="Contact Rose Eapen, Realtor.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div><a class="brand" href="index.html">Rose Eapen <span>Realtor</span></a><div class="broker">[Brokerage name] &middot; [Brokerage phone]</div></div><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Past Projects</a><a href="gallery.html">Photos</a><a href="contact.html" aria-current="page">Contact</a></nav></header>
+<main>
+<section class="narrow"><h1>Contact Rose</h1><p>Send a note and Rose will reply by email.</p>
+<!-- Delivered by FormSubmit to rose@roseeapen.com. After activation, the address in "action" can be replaced by the random code FormSubmit emails. -->
+<form action="https://formsubmit.co/rose@roseeapen.com" method="POST">
+<input type="hidden" name="_subject" value="New inquiry from roseeapen.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" id="next" value="https://roseeapen.com/thanks.html">
+<input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+<label>I am interested in<select name="interest"><option>Buying</option><option>Selling</option><option>Both</option><option>Something else</option></select></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<button class="btn" type="submit">Send message</button>
+</form>
+<p>Or email <a href="mailto:rose@roseeapen.com">rose@roseeapen.com</a>.</p></section>
+<script>document.getElementById('next').value=new URL('thanks.html',location.href).href;</script>
+</main>
+<footer>
+<p><strong>Rose Eapen</strong>, Realtor &middot; <a href="mailto:rose@roseeapen.com">rose@roseeapen.com</a></p>
+<p>[Brokerage name] &middot; [Brokerage phone]</p>
+<p class="todo">Office address and license number. Property information last updated: [date]</p>
+<p>Equal Housing Opportunity</p>
+</footer>
+</body>
+</html>
